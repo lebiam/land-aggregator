@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+    <PackageReference Include="NetTopologySuite" />
+    <PackageReference Include="NetTopologySuite.IO.GeoJSON4STJ" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LandAggregator.Application\LandAggregator.Application.csproj" />
+    <ProjectReference Include="..\LandAggregator.Infrastructure\LandAggregator.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

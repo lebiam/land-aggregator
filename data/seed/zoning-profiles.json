@@ -1,0 +1,30 @@
+[
+  {
+    "zoneCode": "UA",
+    "displayName": "Zone urbaine dense (UA)",
+    "urbanPlanningScore": 90,
+    "buildableFloorAreaCoefficient": 1.20,
+    "isFavorable": true
+  },
+  {
+    "zoneCode": "UB",
+    "displayName": "Zone urbaine intermédiaire (UB)",
+    "urbanPlanningScore": 75,
+    "buildableFloorAreaCoefficient": 0.90,
+    "isFavorable": true
+  },
+  {
+    "zoneCode": "UC",
+    "displayName": "Zone urbaine périphérique (UC)",
+    "urbanPlanningScore": 60,
+    "buildableFloorAreaCoefficient": 0.60,
+    "isFavorable": false
+  },
+  {
+    "zoneCode": "UNKNOWN",
+    "displayName": "Zonage inconnu",
+    "urbanPlanningScore": 40,
+    "buildableFloorAreaCoefficient": 0.40,
+    "isFavorable": false
+  }
+]

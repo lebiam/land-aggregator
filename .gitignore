@@ -1,0 +1,39 @@
+# .NET
+bin/
+obj/
+*.user
+artifacts/
+
+# Node / Angular / Nx
+node_modules/
+dist/
+tmp/
+.nx/
+.angular/
+coverage/
+playwright-report/
+test-results/
+
+# Env / secrets
+.env
+*.env
+!.env.example
+
+# Build / test outputs
+out-tsc/
+*.trx
+[Tt]est[Rr]esults/
+.playwright/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+.DS_Store

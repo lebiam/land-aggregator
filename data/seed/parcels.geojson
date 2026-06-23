@@ -1,0 +1,473 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.36,
+                43.5
+              ],
+              [
+                1.3603096,
+                43.5
+              ],
+              [
+                1.3603096,
+                43.500144
+              ],
+              [
+                1.36,
+                43.500144
+              ],
+              [
+                1.36,
+                43.5
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0001",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "1",
+        "address": "1 rue de la Démonstration",
+        "zoneCode": "UA",
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.3603096,
+                43.5
+              ],
+              [
+                1.360805,
+                43.5
+              ],
+              [
+                1.360805,
+                43.500144
+              ],
+              [
+                1.3603096,
+                43.500144
+              ],
+              [
+                1.3603096,
+                43.5
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0002",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "2",
+        "address": "2 rue de la Démonstration",
+        "zoneCode": "UA",
+        "currentBuildingFootprintSquareMeters": 120
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.360805,
+                43.5
+              ],
+              [
+                1.3611765,
+                43.5
+              ],
+              [
+                1.3611765,
+                43.500144
+              ],
+              [
+                1.360805,
+                43.500144
+              ],
+              [
+                1.360805,
+                43.5
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0003",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "3",
+        "address": "3 rue de la Démonstration",
+        "zoneCode": "UB",
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.36,
+                43.500144
+              ],
+              [
+                1.3603096,
+                43.500144
+              ],
+              [
+                1.3603096,
+                43.5005039
+              ],
+              [
+                1.36,
+                43.5005039
+              ],
+              [
+                1.36,
+                43.500144
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0004",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "4",
+        "address": "4 rue de la Démonstration",
+        "zoneCode": "UB",
+        "currentBuildingFootprintSquareMeters": 90
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.3603096,
+                43.500144
+              ],
+              [
+                1.360805,
+                43.500144
+              ],
+              [
+                1.360805,
+                43.5005039
+              ],
+              [
+                1.3603096,
+                43.5005039
+              ],
+              [
+                1.3603096,
+                43.500144
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0005",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "5",
+        "address": "5 rue de la Démonstration",
+        "zoneCode": "UC",
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.360805,
+                43.500144
+              ],
+              [
+                1.3611765,
+                43.500144
+              ],
+              [
+                1.3611765,
+                43.5005039
+              ],
+              [
+                1.360805,
+                43.5005039
+              ],
+              [
+                1.360805,
+                43.500144
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0006",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "6",
+        "address": "6 rue de la Démonstration",
+        "zoneCode": "UC",
+        "currentBuildingFootprintSquareMeters": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.36,
+                43.5005039
+              ],
+              [
+                1.3603096,
+                43.5005039
+              ],
+              [
+                1.3603096,
+                43.5009538
+              ],
+              [
+                1.36,
+                43.5009538
+              ],
+              [
+                1.36,
+                43.5005039
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0007",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "7",
+        "address": "7 rue de la Démonstration",
+        "zoneCode": "UA",
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.3603096,
+                43.5005039
+              ],
+              [
+                1.360805,
+                43.5005039
+              ],
+              [
+                1.360805,
+                43.5009538
+              ],
+              [
+                1.3603096,
+                43.5009538
+              ],
+              [
+                1.3603096,
+                43.5005039
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0008",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "8",
+        "address": "8 rue de la Démonstration",
+        "zoneCode": null,
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.360805,
+                43.5005039
+              ],
+              [
+                1.3611765,
+                43.5005039
+              ],
+              [
+                1.3611765,
+                43.5009538
+              ],
+              [
+                1.360805,
+                43.5009538
+              ],
+              [
+                1.360805,
+                43.5005039
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0009",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AB",
+        "number": "9",
+        "address": "9 rue de la Démonstration",
+        "zoneCode": "UB",
+        "currentBuildingFootprintSquareMeters": 150
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.3649536,
+                43.5
+              ],
+              [
+                1.3652013,
+                43.5
+              ],
+              [
+                1.3652013,
+                43.500135
+              ],
+              [
+                1.3649536,
+                43.500135
+              ],
+              [
+                1.3649536,
+                43.5
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0010",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AC",
+        "number": "10",
+        "address": "10 chemin Isolé",
+        "zoneCode": "UC",
+        "currentBuildingFootprintSquareMeters": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                1.3649536,
+                43.5005399
+              ],
+              [
+                1.365449,
+                43.5005399
+              ],
+              [
+                1.365449,
+                43.5009898
+              ],
+              [
+                1.3649536,
+                43.5009898
+              ],
+              [
+                1.3649536,
+                43.5005399
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cadastralReference": "DEMO-0011",
+        "cityCode": "99001",
+        "cityName": "Quartier Démonstration",
+        "section": "AC",
+        "number": "11",
+        "address": "11 chemin Isolé",
+        "zoneCode": "UA",
+        "currentBuildingFootprintSquareMeters": 200
+      }
+    }
+  ]
+}

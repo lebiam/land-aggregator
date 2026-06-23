@@ -1,0 +1,68 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  DOTNET_NOLOGO: "true"
+  DOTNET_CLI_TELEMETRY_OPTOUT: "true"
+  buildConfiguration: Release
+
+steps:
+  - task: UseDotNet@2
+    displayName: Install .NET 10 SDK
+    inputs:
+      packageType: sdk
+      version: 10.0.x
+
+  - task: NodeTool@0
+    displayName: Install Node.js
+    inputs:
+      versionSpec: 20.x
+
+  - script: npm install -g pnpm@10
+    displayName: Install pnpm
+
+  - script: dotnet restore apps/api/LandAggregator.sln
+    displayName: Restore .NET dependencies
+
+  - script: pnpm install --frozen-lockfile
+    displayName: Restore Node dependencies
+
+  - script: dotnet build apps/api/LandAggregator.sln -c $(buildConfiguration) --no-restore
+    displayName: Build backend
+
+  - script: >
+      dotnet test apps/api/tests/LandAggregator.Domain.Tests/LandAggregator.Domain.Tests.csproj
+      -c $(buildConfiguration) --logger "trx" --results-directory $(Agent.TempDirectory)/test-results
+    displayName: Backend Domain tests
+
+  - script: >
+      dotnet test apps/api/tests/LandAggregator.Application.Tests/LandAggregator.Application.Tests.csproj
+      -c $(buildConfiguration) --logger "trx" --results-directory $(Agent.TempDirectory)/test-results
+    displayName: Backend Application tests
+
+  - script: >
+      dotnet test apps/api/tests/LandAggregator.IntegrationTests/LandAggregator.IntegrationTests.csproj
+      -c $(buildConfiguration) --logger "trx" --results-directory $(Agent.TempDirectory)/test-results
+    displayName: Backend integration tests (PostGIS via Testcontainers)
+
+  - script: pnpm exec nx run-many -t lint
+    displayName: Lint frontend
+
+  - script: pnpm exec nx run-many -t test
+    displayName: Frontend unit tests
+
+  - script: pnpm exec nx build land-aggregator-web --configuration=production
+    displayName: Build frontend
+
+  - task: PublishTestResults@2
+    displayName: Publish test results
+    condition: succeededOrFailed()
+    inputs:
+      testResultsFormat: VSTest
+      testResultsFiles: "$(Agent.TempDirectory)/test-results/**/*.trx"
+      mergeTestResults: true

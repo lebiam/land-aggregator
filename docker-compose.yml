@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: land-aggregator-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-land_aggregator}
+      POSTGRES_USER: ${POSTGRES_USER:-land}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-land}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - land_aggregator_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-land} -d ${POSTGRES_DB:-land_aggregator}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  land_aggregator_pgdata:

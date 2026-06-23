@@ -1,0 +1,12 @@
+/* Global styles for the Land Aggregator web app. Leaflet/PrimeIcons CSS are added via the
+   build "styles" array; the PrimeNG theme is provided at runtime (providePrimeNG). */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #263238;
+}
